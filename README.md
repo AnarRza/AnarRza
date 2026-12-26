@@ -1,6 +1,7 @@
 ## Anar Rzayev
 
 Full-stack developer (React, TypeScript, Next.js) · Linux & DevOps · RHCSA
+
 Baku, Azerbaijan
 
 ### Open source
